@@ -1,0 +1,38 @@
+{
+  "name": "TriLingua Bobby — Học Anh · Trung · Đức (A0 → C2)",
+  "short_name": "TriLingua Bobby",
+  "description": "Ứng dụng học Tiếng Anh, Tiếng Trung và Tiếng Đức từ A0 đến C2 chạy 100% offline trên máy tính bảng và trình duyệt.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F6E8DA",
+  "theme_color": "#F6E8DA",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "lang": "vi"
+}

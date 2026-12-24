@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="120" fill="#BECCB7"/>
+  <rect x="44" y="44" width="424" height="424" rx="92" fill="#A8492A"/>
+  <text x="256" y="308" font-family="system-ui, sans-serif" font-weight="700" font-size="204" text-anchor="middle" fill="#F6E8DA">TB</text>
+</svg>

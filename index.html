@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#F6E8DA" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="TriLingua Bobby" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <title>TriLingua Bobby — Học Anh · Trung · Đức (A0 → C2 Offline)</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('trilingua_theme');
+          if (!saved) {
+            var raw = localStorage.getItem('trilingua_bobby_offline_state_v1');
+            if (raw) {
+              var parsed = JSON.parse(raw);
+              if (parsed && parsed.settings && parsed.settings.theme) {
+                saved = parsed.settings.theme;
+              }
+            }
+          }
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved === 'light' || saved === 'dark' ? saved : (prefersDark ? 'dark' : 'light');
+          document.documentElement.dataset.theme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#1A1512' : '#F6E8DA');
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-BB9bdacy.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-BC02enqb.js">
+    <link rel="modulepreload" crossorigin href="./assets/pack-de-wTUt2S8y.js">
+    <link rel="modulepreload" crossorigin href="./assets/pack-en-BMnoIjnW.js">
+    <link rel="modulepreload" crossorigin href="./assets/pack-zh-Da9N_WZG.js">
+    <link rel="modulepreload" crossorigin href="./assets/reading-pedagogy-CKwZNxUz.js">
+    <link rel="stylesheet" crossorigin href="./assets/vendor-DLrkldJ_.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-CVof-k_w.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
